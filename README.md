@@ -57,6 +57,4 @@ MATLAB, LTE Toolbox, Filter Designer app, MATLAB Live Editor (`.mlx`)
 
 > The `.mlx` script loads these `.mat` files directly (e.g. `load('TFCOFF.mat')`), so keep them in the same folder as the Live Script for it to run end-to-end.
 
-## Course context
 
-CIE-442 Digital Signal Processing, Zewail City — group project (20% of course grade), Fall 2024. Completed as part of the B.Sc. in Communication and Information Engineering.
